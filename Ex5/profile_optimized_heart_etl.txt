@@ -1,0 +1,28 @@
+         40893 function calls (39987 primitive calls) in 0.142 seconds
+
+   Ordered by: cumulative time
+   List reduced from 1290 to 20 due to restriction <20>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.001    0.001    0.142    0.142 D:\1.Year_5\Advance_Program\TP4\Ex5\heart_complete_fixed.py:42(optimized_heart_etl)
+        4    0.000    0.000    0.030    0.008 C:\Users\User\AppData\Roaming\Python\Python313\site-packages\pandas\util\_decorators.py:325(wrapper)
+        1    0.001    0.001    0.025    0.025 C:\Users\User\AppData\Roaming\Python\Python313\site-packages\pandas\io\parsers\readers.py:868(read_csv)
+        1    0.000    0.000    0.024    0.024 C:\Users\User\AppData\Roaming\Python\Python313\site-packages\pandas\io\parsers\readers.py:583(_read)
+        2    0.000    0.000    0.016    0.008 C:\Users\User\AppData\Roaming\Python\Python313\site-packages\pandas\core\generic.py:3816(to_csv)
+       11    0.002    0.000    0.016    0.001 {built-in method builtins.print}
+        2    0.000    0.000    0.016    0.008 C:\Users\User\AppData\Roaming\Python\Python313\site-packages\pandas\io\formats\format.py:965(to_csv)
+        1    0.001    0.001    0.016    0.016 C:\Users\User\AppData\Roaming\Python\Python313\site-packages\pandas\core\frame.py:6835(duplicated)
+        1    0.000    0.000    0.014    0.014 C:\Users\User\AppData\Roaming\Python\Python313\site-packages\pandas\core\frame.py:1204(__repr__)
+        1    0.000    0.000    0.014    0.014 C:\Users\User\AppData\Roaming\Python\Python313\site-packages\pandas\core\frame.py:1310(to_string)
+        1    0.000    0.000    0.014    0.014 C:\Users\User\AppData\Roaming\Python\Python313\site-packages\pandas\core\groupby\generic.py:1420(aggregate)
+        1    0.000    0.000    0.014    0.014 C:\Users\User\AppData\Roaming\Python\Python313\site-packages\pandas\core\apply.py:172(agg)
+        1    0.000    0.000    0.014    0.014 C:\Users\User\AppData\Roaming\Python\Python313\site-packages\pandas\core\apply.py:415(agg_dict_like)
+        1    0.000    0.000    0.014    0.014 C:\Users\User\AppData\Roaming\Python\Python313\site-packages\pandas\core\apply.py:1570(agg_or_apply_dict_like)
+        2    0.000    0.000    0.014    0.007 C:\Users\User\AppData\Roaming\Python\Python313\site-packages\pandas\io\formats\csvs.py:246(save)
+        1    0.000    0.000    0.014    0.014 C:\Users\User\AppData\Roaming\Python\Python313\site-packages\pandas\io\formats\format.py:939(to_string)
+    49/46    0.001    0.000    0.013    0.000 C:\Users\User\AppData\Roaming\Python\Python313\site-packages\pandas\core\series.py:389(__init__)
+      5/4    0.000    0.000    0.013    0.003 <frozen importlib._bootstrap>:1349(_find_and_load)
+        1    0.000    0.000    0.013    0.013 C:\Users\User\AppData\Roaming\Python\Python313\site-packages\pandas\io\parsers\readers.py:1575(__init__)
+       17    0.000    0.000    0.012    0.001 C:\Users\User\AppData\Roaming\Python\Python313\site-packages\pandas\core\internals\managers.py:317(apply)
+
+
